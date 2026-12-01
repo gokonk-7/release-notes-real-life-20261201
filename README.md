@@ -15,3 +15,7 @@ Run it with Node 22+:
 ```sh
 node main.ts
 ```
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
